@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8">
@@ -7,16 +7,14 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
 body{background:#f5f5f5;color:#111}
-header{position:fixed;top:0;width:100%;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:14px 4%;background:rgba(0,0,0,.85);backdrop-filter:blur(10px)}
+header{position:fixed;top:0;width:100%;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:14px 4%;background:rgba(0,0,0,.9)}
 .logo{color:#fff;font-weight:900;font-size:24px}.logo span{color:#ffc107;font-size:11px;display:block;letter-spacing:2px}
-nav a{color:#ccc;text-decoration:none;margin:0 12px;font-size:14px}nav a:hover,nav a.active{color:#ffc107}
 .hbtn{background:#ffc107;color:#000;padding:10px 18px;border-radius:25px;text-decoration:none;font-weight:800;font-size:13px}
 .hero{min-height:95vh;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.7)),url('https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1600&q=80');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:center;padding:120px 5% 60px;color:#fff}
 .hero h1{font-size:62px;line-height:1.05}.hero h1 span{color:#ffc107}
 .hero p{max-width:500px;margin:18px 0;color:#ddd;line-height:1.6}
 .b1{background:#ffc107;color:#000;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block}
 .b2{border:1px solid #fff;color:#fff;padding:13px 24px;border-radius:30px;text-decoration:none;margin-left:10px;display:inline-block}
-.badge{position:absolute;right:30px;bottom:30px;background:rgba(255,255,255,.15);backdrop-filter:blur(10px);padding:15px 20px;border-radius:15px;text-align:right}
 .features{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;padding:30px 5%;background:#fff}
 .feat h4{font-size:15px}.feat p{font-size:12px;color:#888}
 section{padding:50px 5%}
@@ -27,67 +25,54 @@ section{padding:50px 5%}
 .learn{background:#111;color:#fff;padding:12px 22px;border-radius:25px;text-decoration:none;display:inline-block;font-size:13px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;margin-top:25px}
 .card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.1)}
-.card img{width:100%;height:190px;object-fit:cover}
+.card img{width:100%;height:190px;object-fit:cover;background:#ddd}
 .info{padding:16px}.tag{font-size:11px;font-weight:800;padding:5px 10px;border-radius:15px;color:#fff}
 .info h3{margin:10px 0 4px}.info p{font-size:12px;color:#888}.price{font-size:20px;font-weight:900;margin:10px 0}
 .view{display:flex;justify-content:space-between;align-items:center;background:#111;color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;font-size:13px}
 .testi{background:#111;color:#fff}
 .tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:20px}
-.tcard{background:#fff;color:#111;padding:20px;border-radius:15px}.tcard p{font-size:13px;color:#555;line-height:1.5;margin:10px 0}.tcard b{font-size:14px}
+.tcard{background:#fff;color:#111;padding:20px;border-radius:15px}.tcard p{font-size:13px;color:#555;line-height:1.5;margin:10px 0}
 .cta{border-radius:20px;overflow:hidden;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80');background-size:cover;padding:50px;color:#fff}
 .cta h2{font-size:34px}
 footer{background:#000;color:#aaa;padding:30px 5%;display:flex;justify-content:space-between;flex-wrap:wrap}
 footer a{color:#aaa;text-decoration:none;margin:0 8px;font-size:13px}
-@media(max-width:800px){.hero h1{font-size:38px}.features{grid-template-columns:1fr 1fr}.about,.tgrid{grid-template-columns:1fr}nav{display:none}}
+@media(max-width:800px){.hero h1{font-size:38px}.features{grid-template-columns:1fr 1fr}.about,.tgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><div class="logo">🚗 AutoVista<span>DRIVE YOUR DREAM</span></div><nav><a href="#" class="active">Home</a><a href="#about">About</a><a href="#cars">Services</a><a href="#testi">Testimonials</a><a href="#contact">Contact</a></nav><a class="hbtn" href="https://wa.me/923019485263">Book a Test Drive →</a></header>
-
+<header><div class="logo">AutoVista<span>DRIVE YOUR DREAM</span></div><a class="hbtn" href="https://wa.me/923019485263">Book a Test Drive</a></header>
 <div class="hero">
-<p style="letter-spacing:3px;font-size:12px;color:#ffc107">✦ PREMIUM CARS • FAISALABAD ✦</p>
+<p style="letter-spacing:3px;font-size:12px;color:#ffc107">PREMIUM CARS - FAISALABAD</p>
 <h1>Drive the<br><span>Extraordinary</span></h1>
-<p>At 【entity-AutoVista¦canonical_name=AutoVista】, we bring you the finest selection of premium and reliable cars. Your next journey begins here.</p>
-<div><a class="b1" href="#cars">Browse Our Inventory →</a><a class="b2" href="https://wa.me/923019485263">▶ Watch Video</a></div>
-<div class="badge"><b>Luxury</b><br>Performance<br>Reliability</div>
+<p>At AutoVista, we bring you the finest selection of premium and reliable cars. Your next journey begins here.</p>
+<div><a class="b1" href="#cars">Browse Our Inventory</a><a class="b2" href="https://wa.me/923019485263">Watch Video</a></div>
 </div>
-
 <div class="features">
-<div class="feat">🛡️<h4>Certified Pre-Owned</h4><p>Quality you can trust</p></div>
-<div class="feat">💰<h4>Competitive Pricing</h4><p>Best deals in town</p></div>
-<div class="feat">👨‍💼<h4>Expert Support</h4><p>Here to help you</p></div>
-<div class="feat">🔄<h4>Easy Trade-In</h4><p>Upgrade with confidence</p></div>
+<div class="feat"><h4>Certified Pre-Owned</h4><p>Quality you can trust</p></div>
+<div class="feat"><h4>Competitive Pricing</h4><p>Best deals in town</p></div>
+<div class="feat"><h4>Expert Support</h4><p>Here to help you</p></div>
+<div class="feat"><h4>Easy Trade-In</h4><p>Upgrade with confidence</p></div>
 </div>
-
 <section id="about"><div class="about">
 <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80">
-<div><p style="color:#f5a623;font-weight:800;font-size:12px;letter-spacing:2px">ABOUT AUTOVISTA</p><h2>Your Trusted Car Partner</h2><p>【entity-AutoVista¦canonical_name=AutoVista】 more than just a dealership - we're your long-term car partner. We offer a wide range of top-quality vehicles, transparent pricing, and expert support. Our goal is to make your car buying experience simple, smooth, and enjoyable.</p><div class="check"><span>✔ Wide range of new & used cars</span><span>✔ Transparent & secure transactions</span><span>✔ Professional & friendly team</span><span>✔ After-sales support</span></div><a class="learn" href="https://wa.me/923019485263">Learn More →</a></div>
+<div><p style="color:#f5a623;font-weight:800;font-size:12px;letter-spacing:2px">ABOUT AUTOVISTA</p><h2>Your Trusted Car Partner</h2><p>AutoVista more than just a dealership - we are your long-term car partner. We offer a wide range of top-quality vehicles, transparent pricing, and expert support.</p><div class="check"><span>Wide range of new & used cars</span><span>Transparent & secure transactions</span><span>Professional & friendly team</span><span>After-sales support</span></div><a class="learn" href="https://wa.me/923019485263">Learn More</a></div>
 </div></section>
-
 <section id="cars" style="background:#fff"><p style="font-size:12px;letter-spacing:2px;color:#f5a623;font-weight:800">FEATURED CARS</p><h2 style="font-size:32px">Popular Cars for You</h2><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#ffc107;color:#000">Best Seller</span><h3>【entity-Toyota¦canonical_name=Toyota】 Corolla</h3><p>2023 • Automatic • Petrol</p><div class="price">Rs. 68,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Corolla leni hai">View Details <span>→</span></a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#2196f3">New Arrival</span><h3>【entity-Toyota¦canonical_name=Toyota】 Fortuner</h3><p>2024 • Automatic • Diesel</p><div class="price">Rs. 1,45,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Fortuner leni hai">View Details <span>→</span></a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#4caf50">Popular</span><h3>【entity-Honda¦canonical_name=Honda】 Civic</h3><p>2023 • Automatic • Petrol</p><div class="price">Rs. 95,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Civic leni hai">View Details <span>→</span></a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#9c27b0">Luxury</span><h3>【entity-Toyota¦canonical_name=Toyota】 Land Cruiser</h3><p>2024 • Automatic • Diesel</p><div class="price">Rs. 2,80,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Land Cruiser leni hai">View Details <span>→</span></a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#ff9800">Best Seller</span><h3>【entity-BMW¦canonical_name=BMW】 M4 Coupe</h3><p>2022 • Automatic • Petrol</p><div class="price">Rs. 3,10,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe BMW leni hai">View Details <span>→</span></a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1614200187524-dc4b892acf16?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#2196f3">New Arrival</span><h3>【entity-Kia¦canonical_name=Kia】 Sportage</h3><p>2024 • Automatic • Petrol</p><div class="price">Rs. 92,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Sportage leni hai">View Details <span>→</span></a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e8aa?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#4caf50">Popular</span><h3>【entity-Honda¦canonical_name=Honda】 City</h3><p>2023 • Automatic • Petrol</p><div class="price">Rs. 48,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe City leni hai">View Details <span>→</span></a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#9c27b0">Luxury</span><h3>【entity-Audi¦canonical_name=Audi】 A4</h3><p>2023 • Automatic • Petrol</p><div class="price">Rs. 1,85,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Audi leni hai">View Details <span>→</span></a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#ffc107;color:#000">Best Seller</span><h3>【entity-Toyota¦canonical_name=Toyota】 Corolla</h3><p>2023 - Automatic - Petrol</p><div class="price">Rs. 68,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Corolla leni hai">View Details <span>-></span></a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#2196f3">New Arrival</span><h3>【entity-Toyota¦canonical_name=Toyota】 Fortuner</h3><p>2024 - Automatic - Diesel</p><div class="price">Rs. 1,45,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Fortuner leni hai">View Details <span>-></span></a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#4caf50">Popular</span><h3>【entity-Honda¦canonical_name=Honda】 Civic</h3><p>2023 - Automatic - Petrol</p><div class="price">Rs. 95,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Civic leni hai">View Details <span>-></span></a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#9c27b0">Luxury</span><h3>【entity-Toyota¦canonical_name=Toyota】 Land Cruiser</h3><p>2024 - Automatic - Diesel</p><div class="price">Rs. 2,80,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Land Cruiser leni hai">View Details <span>-></span></a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#ff9800">Best Seller</span><h3>【entity-BMW¦canonical_name=BMW】 M4 Coupe</h3><p>2022 - Automatic - Petrol</p><div class="price">Rs. 3,10,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe 【entity-BMW¦canonical_name=BMW】 leni hai">View Details <span>-></span></a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#2196f3">New Arrival</span><h3>Kia Sportage</h3><p>2024 - Automatic - Petrol</p><div class="price">Rs. 92,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Sportage leni hai">View Details <span>-></span></a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#4caf50">Popular</span><h3>【entity-Honda¦canonical_name=Honda】 City</h3><p>2023 - Automatic - Petrol</p><div class="price">Rs. 48,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe City leni hai">View Details <span>-></span></a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=800&q=80"><div class="info"><span class="tag" style="background:#9c27b0">Luxury</span><h3>【entity-Audi¦canonical_name=Audi】 A4</h3><p>2023 - Automatic - Petrol</p><div class="price">Rs. 1,85,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe 【entity-Audi¦canonical_name=Audi】 leni hai">View Details <span>-></span></a></div></div>
 </div></section>
-
 <section id="testi" class="testi"><p style="font-size:12px;letter-spacing:2px;color:#ffc107">TESTIMONIALS</p><h2 style="font-size:32px">What Our Customers Say</h2><div class="tgrid">
-<div class="tcard"><b>⭐⭐⭐⭐⭐</b><p>"Amazing experience! The team was very helpful and made the whole process so easy. Highly recommended."</p><b>【entity-Ahmed Khan¦canonical_name=Ahmed Khan】</b><p>Lahore</p></div>
-<div class="tcard"><b>⭐⭐⭐⭐⭐</b><p>"Found the perfect car at a great price. The staff is professional and truly cares about their customers."</p><b>Sara Ahmed</b><p>Karachi</p></div>
-<div class="tcard"><b>⭐⭐⭐⭐⭐</b><p>"Excellent service and a wide variety of cars. I'm really happy with my purchase and would definitely come back."</p><b>Shahzaib Raza</b><p>Faisalabad</p></div>
+<div class="tcard"><b>5 Stars</b><p>Amazing experience! The team was very helpful and made the whole process so easy. Highly recommended.</p><b>Ahmed Khan</b><p>Lahore</p></div>
+<div class="tcard"><b>5 Stars</b><p>Found the perfect car at a great price. The staff is professional and truly cares about their customers.</p><b>Sara Ahmed</b><p>Karachi</p></div>
+<div class="tcard"><b>5 Stars</b><p>Excellent service and a wide variety of cars. I am really happy with my purchase.</p><b>Shahzaib Raza</b><p>Faisalabad</p></div>
 </div></section>
-
-<section id="contact"><div class="cta"><p style="letter-spacing:2px;font-size:12px;color:#ffc107">READY TO DRIVE?</p><h2>Book Your Test Drive Today</h2><p style="margin:12px 0;color:#ddd">Experience the thrill of your dream car. Schedule a test drive and let us help you find the perfect vehicle.</p><a class="b1" href="https://wa.me/923019485263?text=Mujhe Test Drive book karni hai">Schedule a Test Drive →</a><p style="margin-top:20px;font-size:13px">📞 0301-9485263 &nbsp; | &nbsp; 📍 Faisalabad &nbsp; | &nbsp; 📧 info@autovista.pk</p></div></section>
-<footer><div>🚗 <b style="color:#fff">AutoVista</b><br><small>© 2026 【entity-AutoVista¦canonical_name=AutoVista】 All rights reserved.</small></div><div><a href="#">Home</a><a href="#">Inventory</a><a href="#">About</a><a href="#">Services</a><a href="#">Contact</a></div></footer>
-
-<script>
-// Animation - JS wali, 100% chalegi
-let x=0; setInterval(()=>{x=x-1; if(x<-800)x=0; document.querySelector('.hero').style.backgroundPosition = (50+x*0.05)+'% center';},30);
-let s=1,d=1; setInterval(()=>{s+=d*0.01; if(s>1.1)d=-1; if(s<1)d=1; document.querySelectorAll('.card').forEach((c,i)=>{c.style.transform='translateY('+Math.sin(Date.now()/500+i)*5+'px)'});},30);
-</script>
+<section id="contact"><div class="cta"><p style="letter-spacing:2px;font-size:12px;color:#ffc107">READY TO DRIVE?</p><h2>Book Your Test Drive Today</h2><p style="margin:12px 0;color:#ddd">Experience the thrill of your dream car. Schedule a test drive and let us help you find the perfect vehicle.</p><a class="b1" href="https://wa.me/923019485263?text=Mujhe Test Drive book karni hai">Schedule a Test Drive</a><p style="margin-top:20px;font-size:13px">0301-9485263 | Faisalabad | info@autovista.pk</p></div></section>
+<footer><div><b style="color:#fff">AutoVista</b><br><small>© 2026 AutoVista All rights reserved.</small></div><div><a href="#">Home</a><a href="#">Inventory</a><a href="#">About</a><a href="#">Services</a><a href="#">Contact</a></div></footer>
 </body>
 </html>
